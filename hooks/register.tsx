@@ -54,8 +54,14 @@ export const register: Register = on => {
     }
     const set = await $.theme.set(LOOK)
 
-    if (!set.isDrawn) {
-      $.ui.status(set.reason)
+    // Set before the app attaches, the theme stands and draws once it does
+    // (isDrawn false, with a requestId): nothing to report, and no status line
+    // left pinned after it draws. Only a theme that will not draw is noted, in
+    // the debug log.
+    $.ui.status(undefined)
+
+    if (!set.isDrawn && set.requestId === undefined) {
+      $.ui.log(`m3-expressive: ${set.reason}`, { to: 'debug' })
     }
 
     return next(e)
