@@ -2,7 +2,7 @@
 
 A Material 3 Expressive look for the Claude desktop and mobile apps.
 
-Soft rounded shapes float slowly around the edges of the window: cookies, clovers, flowers, pills, arches and rounded polygons, in classic red, yellow, blue and green. Now and then one gives a gentle spring bounce, and a few of them spring-morph into a different shape and back. The middle of the window, where the conversation sits, and the message box at the bottom are kept clear, and the panels are frosted so text stays easy to read.
+Soft rounded shapes float slowly around the edges of the window: cookies, clovers, flowers, pills, arches and rounded polygons, in classic red, yellow, blue and green. Now and then one gives a gentle spring bounce, and a few of them spring-morph into a different shape and back. The middle of the window, where the conversation sits, and the message box at the bottom are kept clear, and the shapes are soft enough that text stays easy to read.
 
 - **Light mode:** white background with soft pastel shapes.
 - **Dark mode:** deep space gray background with dimmer shapes.

@@ -40,8 +40,9 @@ const SCENE_NAME = 'm3-expressive-shapes'
 
 const LOOK: ThemeSetArgs = {
   colors: theme,
-  // Frosted panels keep the conversation calm over the moving shapes.
-  backdrop: { scene: SCENE_NAME, glass: { blur: 20, opacity: 0.72 } },
+  // No frosted glass: the panels keep their own surfaces. A blurred panel over
+  // a moving backdrop can drop out for a frame while scrolling.
+  backdrop: { scene: SCENE_NAME, glass: false },
 }
 
 export const register: Register = on => {
@@ -66,11 +67,12 @@ export const register: Register = on => {
     }
     const { Svg } = $.ui.resolve(e)
 
+    // Drawn as an image, not a sandboxed frame: CSS and SMIL animation still
+    // run, at a lower cost than a frame.
     return (
       <Svg
         source={SCENE}
         alt="Soft rounded shapes in red, yellow, blue and green drifting slowly at the edges"
-        isInteractive
       />
     )
   })

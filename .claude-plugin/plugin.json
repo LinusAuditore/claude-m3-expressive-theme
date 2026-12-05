@@ -1,6 +1,6 @@
 {
   "name": "m3-expressive",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Material 3 Expressive look: slow-floating rounded shapes in red, yellow, blue and green, with gentle spring bounces and morphs.",
   "author": { "name": "LinusAuditore" },
   "license": "BSD-2-Clause",

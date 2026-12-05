@@ -116,15 +116,15 @@ const body = shapes
 const css = `
 .bg{fill:#ffffff}
 .r{fill:#f2a49d}.y{fill:#f8d775}.b{fill:#a7c4f5}.g{fill:#9fd6ae}
-path{opacity:.72}
+path{opacity:.4}
 .r.sm{fill:#e8574d}.y.sm{fill:#f2b81c}.b.sm{fill:#4a82e8}.g.sm{fill:#3aa65f}
-path.sm{opacity:.55}
+path.sm{opacity:.3}
 @media (prefers-color-scheme: dark){
 .bg{fill:#16171b}
 .r{fill:#d2625b}.y{fill:#ddb446}.b{fill:#5b87d8}.g{fill:#4c9d6a}
-path{opacity:.4}
+path{opacity:.22}
 .r.sm{fill:#ee7d74}.y.sm{fill:#f5c94e}.b.sm{fill:#7aa6f2}.g.sm{fill:#63c486}
-path.sm{opacity:.5}
+path.sm{opacity:.28}
 }
 .fa,.fb,.fc{animation-timing-function:ease-in-out;animation-iteration-count:infinite;animation-direction:alternate}
 .fa{animation-name:fa}.fb{animation-name:fb}.fc{animation-name:fc}
